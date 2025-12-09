@@ -1,0 +1,5 @@
+rootProject.name = 'DzGra'
+include 'db'
+include 'service'
+include 'api'
+
